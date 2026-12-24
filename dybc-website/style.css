@@ -1,0 +1,45 @@
+:root { --bg:#fbf6ea; --ink:#12291f; --green:#17603f; --sand:#f3dfae; --line:#9cc3ac; }
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme:dark; --bg:#0e1f17; --ink:#eaf3ec; --green:#144a32; --line:#2b5741; }
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 system-ui,sans-serif; }
+h1,h2,.n { font-family:"Bricolage Grotesque",system-ui,sans-serif; line-height:1.1; margin:0 0 .5em; }
+h1 { font-size:clamp(2.4rem,8vw,4.5rem); max-width:14ch; }
+h2 { font-size:1.6rem; }
+a { color:inherit; }
+header { background:var(--green); color:#fff; }
+nav, header > div, section, footer { max-width:960px; margin:auto; padding:40px 20px; }
+nav { display:flex; flex-wrap:wrap; align-items:center; gap:16px; padding-top:16px; padding-bottom:16px; }
+.brand { display:flex; align-items:center; gap:10px; margin-right:auto; font-weight:700; text-decoration:none; }
+.brand img { width:56px; height:56px; border-radius:50%; background:#fff; }
+.hero { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:32px; align-items:center; }
+.hero-logo { display:block; width:min(320px,80%); margin:auto; border-radius:50%; background:#fff; padding:6px; }
+.btn { display:inline-block; background:var(--sand); color:#12291f; padding:12px 20px; border-radius:6px; font-weight:700; text-decoration:none; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:24px; }
+.grid > div { border-top:3px solid var(--line); padding-top:14px; }
+.grid img { width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:8px; }
+.n { display:block; font-size:2.4rem; margin:0; }
+.contacts { list-style:none; padding:0; }
+.contacts li { display:flex; align-items:center; gap:14px; margin-bottom:16px; overflow-wrap:anywhere; }
+.contacts i { flex:none; width:44px; height:44px; border-radius:50%; display:grid; place-items:center; color:#fff; font-size:20px; }
+/* Background photo on all pages */
+:root { --ink:#fff; --line:#f3dfae; color-scheme:dark; }
+
+body {
+  background: transparent;
+  color: #fff;
+  min-height: 100vh;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(rgba(5,30,22,.65), rgba(5,30,22,.65)),
+    url("images/background.jpg") center 60% / cover no-repeat;
+}
+
+header { background: rgba(23,96,63,.55); }
